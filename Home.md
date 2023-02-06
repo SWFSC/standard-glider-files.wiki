@@ -10,7 +10,7 @@ The [AERD](https://www.fisheries.noaa.gov/about/antarctic-ecosystem-research-div
 ## Folders
 
 ### Standard glider files
- These files are ones that are used on Persistor (up to 8.6) or Processor (10 +) Slocum G3 gliders. They are not a comprehensive set of files, but files that are used by AERD on their gliders.   
+ These files are used on Persistor (up to 8.6) or Processor (10 +) Slocum G3 gliders. They are not a comprehensive set of files, but files that are used by AERD on their gliders.   
 
 #### Glider
 These files are to be used on the glider computer. 
@@ -19,10 +19,10 @@ These files are to be used on the glider computer.
 Files that are used with missions such as sampleXX.ma, surfacXX.ma, and yoXX.ma.
 
   ##### Mission
-Files that run using the *run* or *loadmission* commands. 
+Files that run using the *run* or *loadmission* commands. These files have file extensions of .mi
 
   ##### Config
-Files found in the Config folder.
+Files found in the Config folder. 
 
 #### Science
 These files are to be used on the science computer. 
