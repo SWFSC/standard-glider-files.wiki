@@ -10,7 +10,7 @@ The [AERD](https://www.fisheries.noaa.gov/about/antarctic-ecosystem-research-div
 ## Folders
 
 ### Standard glider files
- These files are used on Persistor (up to 8.6) or Processor (10 +) Slocum G3 gliders. They are not a comprehensive set of files, but files that are used by AERD on their gliders.   
+ These files are used on Persistor (up to 8.6) or Processor (10 +) Slocum G3 gliders. They are not a comprehensive set of files, but files that are used by AMLR on their gliders.   
 
 #### Glider
 These files are to be used on the glider computer. 
@@ -46,4 +46,4 @@ This is all the cache files that have been pulled from all of our gliders, both 
 
 ### SFMC Scripts
 
-Scripts that are used on the SFMC for doing specific tasks. 
+Scripts that are used on the Slocum Fleet Mission Control (SFMC) for doing specific tasks. 
