@@ -41,7 +41,7 @@ Sensor specific files that go in the Science computer Config folder.
 
 ### Cache
 
-This is all the cache files that have been pulled from all of our gliders, both from the glider and science computers.
+This is all the cache files that have been pulled from all of our gliders, both from the glider and science computers, both cac and ccc.
 
 
 ### SFMC Scripts
