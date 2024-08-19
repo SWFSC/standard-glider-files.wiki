@@ -1,4 +1,4 @@
-Welcome to the Standard-glider-files wiki!
+Welcome to the standard-glider-files wiki!
 
 See the pages navigation menu to the right for a complete list of wiki pages and contents.
 
@@ -16,10 +16,10 @@ The [AERD](https://www.fisheries.noaa.gov/about/antarctic-ecosystem-research-div
 These files are to be used on the glider computer. 
 
   ##### Mafiles
-Files that are used with missions such as sampleXX.ma, surfacXX.ma, and yoXX.ma.
+Files that are used with missions such as sampleXX.ma, surfacXX.ma, and yoXX.ma. These go into the mafiles folder on the glider computer.
 
   ##### Mission
-Files that run using the *run* or *loadmission* commands. These files have file extensions of .mi
+Files that run using the *run* or *loadmission* commands. These files have file extensions of .mi. These go into the missions folder on the glider computer.
 
   ##### Config
 Files found in the Config folder. 
@@ -47,3 +47,7 @@ This is all the cache files that have been pulled from all of our gliders, both 
 ### SFMC Scripts
 
 Scripts that are used on the Slocum Fleet Mission Control (SFMC) for doing specific tasks. 
+
+### Waypoint plans
+
+These are standard waypoint plans that the US AMLR program uses. Rename the file to goto_lXX.ma where XX is the waypoint plan that your mission is pointing to. 
